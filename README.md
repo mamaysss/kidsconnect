@@ -22,8 +22,6 @@ npm run build
 - Защита от двойной записи (`createIdleGuard`), понятные ошибки по статусам (`apiError`), повтор запроса в каталоге.
 - Поиск с задержкой 300 мс.
 
-## Не сделано
-Карта («На карте»), авторизация, реальный бэкенд, Lighthouse-замеры.
 
 ## GitHub Pages
 Деплой автоматический: `.github/workflows/deploy.yml` собирает `npm run generate` при каждом push в `main`.
