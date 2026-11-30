@@ -1,6 +1,5 @@
 # KidsConnect — frontend (Nuxt 4)
 
-Сервис для родителей: поиск кружков и запись детей. Nuxt 4 + TypeScript + Pinia, архитектура как в `workflow-nuxt4`.
 
 ```bash
 npm install
