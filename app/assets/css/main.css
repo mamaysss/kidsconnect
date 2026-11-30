@@ -1,0 +1,42 @@
+:root {
+  --maroon: #74212f;
+  --maroon-dark: #5f1a27;
+  --pink: #d96a7d;
+  --pink-text: #e07a8c;
+  --sand: #f6d8a8;
+  --bg: #eeeeee;
+  --card: #ffffff;
+  --text: #2b2b2b;
+  --muted: #6b6b6b;
+  --radius: 6px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: 'Montserrat', system-ui, sans-serif;
+  color: var(--text);
+  background: #fff;
+  font-size: 12px;
+}
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--maroon); outline-offset: 2px; }
+
+.page { max-width: 1000px; margin: 0 auto; padding: 18px 16px 40px; }
+.panel { background: var(--bg); border-radius: 10px; padding: 18px; }
+
+.btn {
+  border: 0; border-radius: 4px; padding: 8px 16px; font-size: 11px; font-weight: 500;
+  background: var(--maroon); color: #fff; transition: background .15s;
+}
+.btn:hover { background: var(--maroon-dark); }
+.btn-light { background: #fff; color: var(--text); display: inline-flex; align-items: center; gap: 6px; }
+.btn-light:hover { background: #f7f7f7; }
+
+.badge { font-size: 10px; padding: 3px 9px; border-radius: 3px; white-space: nowrap; font-weight: 500; }
+.badge-price { background: var(--pink); color: #fff; }
+.badge-outline { background: #fff; color: var(--text); border: 1px solid var(--pink); }
+.chip { background: var(--sand); border-radius: 3px; padding: 5px 14px; font-size: 10.5px; white-space: nowrap; }
+.card { background: var(--card); border-radius: 4px; border-top: 1.5px solid var(--maroon); }
+
+@media (max-width: 720px) { .panel { padding: 12px; } }
